@@ -2,7 +2,7 @@
 
 This application code mostly is a mix of third-party frameworks/libraries/components, configured to work well together (see details about all those below). It follows standard conventions for most large NestJs-based projects.  
 
-We used exactly the same Stack (TS, NestJs, GraphQL/REST) in our company Open-Source projects (<https://github.com/ever-co/ever-gauzy>, <https://github.com/ever-co/ever-demand>, and many others) as well as our internal proprietary closed-source projects (e.g. <https://github.com/ever-co/ever-gauzy-ai>) for many years. We have also built numerous commercial projects with exactly the same software Stack and we love it!  
+We used exactly the same Stack (TS, NestJs, GraphQL/REST) in our company Open-Source projects (<https://github.com/ever-co/gauzy>, <https://github.com/ever-co/demand>, and many others) as well as our internal proprietary closed-source projects (e.g. <https://github.com/ever-co/gauzy-ai>) for many years. We have also built numerous commercial projects with exactly the same software Stack and we love it!  
 
 Essentially, all credit belongs to those libraries listed below and 100s of other packages from [package.json](package.json) file!  
 So, you will not find any "unique" code in this repo, more just a "standard" way to use all those things together.
