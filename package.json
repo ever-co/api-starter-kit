@@ -19,10 +19,10 @@
 	"homepage": "https://github.com/ever-co",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/ever-co/ever-api-starter-kit.git"
+		"url": "https://github.com/ever-co/api-starter-kit.git"
 	},
 	"bugs": {
-		"url": "https://github.com/ever-co/ever-api-starter-kit/issues"
+		"url": "https://github.com/ever-co/api-starter-kit/issues"
 	},
 	"scripts": {
 		"prebuild": "rimraf dist && rimraf tsconfig.tsbuildinfo && rimraf src/schemas/schema.graphql",
