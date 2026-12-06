@@ -47,7 +47,7 @@ ARG IS_DISABLE_AUTH
 FROM node:26.12.1-alpine3.23 AS dependencies
 
 LABEL maintainer="ever@ever.co"
-LABEL org.opencontainers.image.source https://github.com/ever-co/ever-ever-api-starter-kit
+LABEL org.opencontainers.image.source https://github.com/ever-co/api-starter-kit
 
 ENV CI=true
 
@@ -109,6 +109,10 @@ RUN yarn build:prod
 
 # production
 FROM node:26.12.1-alpine3.23 AS production
+
+# Labels do not carry over from the build stage: the published image is this stage.
+LABEL maintainer="ever@ever.co"
+LABEL org.opencontainers.image.source="https://github.com/ever-co/api-starter-kit"
 
 WORKDIR /srv/ever-api-starter-kit
 
