@@ -110,6 +110,10 @@ RUN yarn build:prod
 # production
 FROM node:26.12.1-alpine3.23 AS production
 
+# Labels do not carry over from the build stage: the published image is this stage.
+LABEL maintainer="ever@ever.co"
+LABEL org.opencontainers.image.source="https://github.com/ever-co/api-starter-kit"
+
 WORKDIR /srv/ever-api-starter-kit
 
 COPY --chown=node:node --from=dependencies /wait ./wait
