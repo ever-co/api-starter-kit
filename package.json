@@ -228,6 +228,9 @@
 		},
 		"npmPublish": false
 	},
+	"resolutions": {
+		"@nestjs/graphql/ws": "^8.23.2"
+	},
 	"prettier": {
 		"singleQuote": true
 	},
