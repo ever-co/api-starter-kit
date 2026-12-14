@@ -55,7 +55,7 @@
 		"migration:rollback": "ts-node -r tsconfig-paths/register --project ./tsconfig.json  ./node_modules/typeorm/cli.js migration:revert -d ./src/orm-config.ts"
 	},
 	"dependencies": {
-		"@apollo/gateway": "^2.14.5",
+		"@apollo/gateway": "~2.13.4",
 		"@apollo/server": "^5.5.4",
 		"@apollo/subgraph": "^2.17.1",
 		"@as-integrations/express5": "^1.1.2",
